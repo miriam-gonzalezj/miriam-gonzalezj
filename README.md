@@ -12,7 +12,7 @@ numbers match.
 
 <img src="logo-miribooks.png" width="28" height="28" align="absmiddle" alt=""> **MiriBooks:** one inventory for my paper and digital books: scan a barcode and know whether I already own it. Android (Java), Python on Cloud Run and BigQuery, built data first. [Project](https://github.com/miriam-gonzalezj/miribooks)
 
-<img src="logo-latido.png" width="28" height="28" align="absmiddle" alt=""> **Latido Miri:** an Android app (Java) that reads a blood pressure monitor's display and replaces a manual log. [Code](https://github.com/miriam-gonzalezj/blood-pressure-tracker)
+<img src="logo-latido.png" width="28" height="28" align="absmiddle" alt=""> **Latido Miri:** an Android app (Java) that reads a blood pressure monitor's display with the camera and replaces a manual log. It leaves a field blank rather than save a wrong value. Private code, available on request.
 
 <img src="logo-targetbell.png" width="28" height="28" align="absmiddle" alt=""> **TargetBell:** price alerts in Mexican pesos for US stocks: an Android app (Java), GitHub Actions, Python and Telegram. Private code, available on request.
 
@@ -40,7 +40,7 @@ nuevo en paralelo hasta que los números cuadran.
 **[Ver mis proyectos →](https://miriam-gonzalezj.github.io)**
 
 - **MiriBooks:** un solo inventario para mis libros en papel y digitales: escaneo el código de barras y sé si ya lo tengo. Android (Java), Python en Cloud Run y BigQuery, construida con los datos primero. [Proyecto](https://github.com/miriam-gonzalezj/miribooks)
-- **Latido Miri:** app de Android (Java) que lee la pantalla de un baumanómetro y reemplaza el registro a mano.
+- **Latido Miri:** app de Android (Java) que lee con la cámara la pantalla de un baumanómetro y reemplaza el registro a mano. Prefiere dejar un campo vacío antes que guardar un valor equivocado. Código privado, disponible a solicitud.
 - **TargetBell:** alertas de precio en pesos para acciones de Estados Unidos, con app de Android (Java), GitHub Actions, Python y Telegram. Código privado, disponible a solicitud.
 
 </details>
