@@ -14,7 +14,7 @@ numbers match.
 
 <img src="logo-latido.png" width="28" height="28" align="absmiddle" alt=""> **Latido Miri:** an Android app (Java) that reads a blood pressure monitor's display with the camera and replaces a manual log. It leaves a field blank rather than save a wrong value. Private code, available on request.
 
-<img src="logo-targetbell.png" width="28" height="28" align="absmiddle" alt=""> **TargetBell:** price alerts in Mexican pesos for US stocks: an Android app (Java), GitHub Actions, Python and Telegram. Private code, available on request.
+<img src="logo-targetbell.png" width="28" height="28" align="absmiddle" alt=""> **TargetBell:** price alerts for US stocks, in dollars or Mexican pesos: an Android app (Java), GitHub Actions, Python and Telegram. Private code, available on request.
 
 ## Tech
 
@@ -41,7 +41,7 @@ nuevo en paralelo hasta que los números cuadran.
 
 - **MiriBooks:** un solo inventario para mis libros en papel y digitales: escaneo el código de barras y sé si ya lo tengo. Android (Java), Python en Cloud Run y BigQuery, construida con los datos primero. [Proyecto](https://github.com/miriam-gonzalezj/miribooks)
 - **Latido Miri:** app de Android (Java) que lee con la cámara la pantalla de un baumanómetro y reemplaza el registro a mano. Prefiere dejar un campo vacío antes que guardar un valor equivocado. Código privado, disponible a solicitud.
-- **TargetBell:** alertas de precio en pesos para acciones de Estados Unidos, con app de Android (Java), GitHub Actions, Python y Telegram. Código privado, disponible a solicitud.
+- **TargetBell:** alertas de precio para acciones de Estados Unidos, en dólares o en pesos, con app de Android (Java), GitHub Actions, Python y Telegram. Código privado, disponible a solicitud.
 
 </details>
 
