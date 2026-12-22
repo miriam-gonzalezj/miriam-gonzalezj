@@ -1,6 +1,6 @@
 # Miriam González Jaimes
 
-**AI & Data Strategy** · 18 years in data at HSBC Mexico · Computer Engineering
+**AI & Data Strategy** · Ex-HSBC Mexico, data and credit risk · Computer Engineering
 
 I use AI to make operations efficient and accurate. I start by seeing how a process really works,
 then design around what the business actually needs, and run old and new in parallel until the
@@ -31,7 +31,7 @@ Java · Python · SQL · BigQuery · SAS · Google Cloud Platform · Android · 
 
 <br>
 
-**Estrategia de IA y datos** · 18 años en datos en HSBC México · Ingeniería en Computación
+**Estrategia de IA y datos** · Ex-HSBC México, datos y riesgo de crédito · Ingeniería en Computación
 
 Uso la IA para que las operaciones sean eficientes y precisas. Empiezo por ver cómo funciona de
 verdad un proceso, diseño alrededor de lo que el negocio realmente necesita, y corro lo viejo y lo
